@@ -1,6 +1,6 @@
 <?php
 
-namespace App\Models\Modules\ExcelEngine\Dataset;
+namespace App\Modules\ExcelEngine\Dataset;
 
 use Illuminate\Database\Eloquent\Model;
 use Illuminate\Database\Eloquent\Relations\HasMany;
